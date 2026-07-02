@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #3498db;
+  --color-secondary: #BE123C;
+  --font-itim: var(--font-itim);
+  --font-montserrat: var(--font-montserrat);
+  --font-body: var(--font-body);
+}
+
+body {
+  font-family: var(--font-body), sans-serif;
+}
